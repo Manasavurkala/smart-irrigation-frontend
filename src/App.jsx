@@ -162,7 +162,7 @@ function recommendCrop(moisture, temperature, humidity, rainfall) {
 }
 
 // ─── BACKEND CALLS ────────────────────────────────────────────────────────
-const API = "https://smart-irrigation-api-q75a.onrender.com/";
+const API = "https://smart-irrigation-api-q75a.onrender.com";
 const postAPI = async (path, body) => { try { const r = await fetch(API + path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); return await r.json(); } catch { return null; } };
 const getAPI = async (path) => { try { const r = await fetch(API + path); return await r.json(); } catch { return null; } };
 
